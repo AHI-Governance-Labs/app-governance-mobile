@@ -1,0 +1,3 @@
+// Local iOS Firebase/Google OAuth overrides.
+// Keep real values out of source control when needed.
+GOOGLE_REVERSED_CLIENT_ID=
